@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- USB Class 7 corresponds to Printers -->
+    <usb-device class="7" />
+    <usb-device class="0" />
+</resources>

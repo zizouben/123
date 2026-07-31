@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">USB Print Manager</string>
+    <string name="title_printers">Regular USB Printers</string>
+    <string name="title_print_document">Print Document</string>
+    <string name="title_history">Print History</string>
+</resources>
