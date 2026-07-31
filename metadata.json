@@ -1,0 +1,6 @@
+{
+  "name": "USB Print Manager",
+  "description": "Complete offline USB Print Manager for Android & Web with real-time USB OTG printer detection, ESC/POS & document printing engine, SAF file picker, print queue, print history, and Kotlin clean architecture code exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
